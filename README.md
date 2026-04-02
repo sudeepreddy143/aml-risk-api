@@ -32,12 +32,9 @@ pytest tests/ -v
 
 The test suite trains the model automatically if `models/model.pkl` is missing.
 
-## Docker
+## Deploy (Render)
 
-```bash
-docker build -t fraud-api .
-docker run -p 8000:8000 fraud-api
-```
+This repo includes `render.yaml` for a **Python** web service: install + train on build, then `uvicorn` on `$PORT`. Connect the repository in the Render dashboard and apply the blueprint, or create a Web Service with the same build/start commands from that file.
 
 ## Environment
 
